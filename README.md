@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack &amp; skills"></picture>
 
 <a href="https://github.com/rayxvyy/WrtPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-wrtpulse-dark.svg"><img src="assets/project-wrtpulse-light.svg" width="49%" alt="WrtPulse"></picture></a>
 
