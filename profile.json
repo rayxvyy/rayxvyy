@@ -17,237 +17,94 @@
     "stats",
     "streak"
   ],
-  "hidden": [
-    "socials"
-  ],
+  "hidden": ["socials"],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Rafay.",
-    "subtitle": "Remote IT & customer support",
+    "subtitle": "Freelance & Tech Enthusiast",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
-      {
-        "icon": "location_on",
-        "label": "Karachi, Pakistan"
-      },
-      {
-        "icon": "support",
-        "label": "Remote support"
-      }
+      { "icon": "public", "label": "Earth" },
+      { "icon": "person", "label": "Hobbyist" },
+      { "icon": "book_2", "label": "Self-taught" }
     ]
   },
   "about": {
     "title": "About me",
     "items": [
-      {
-        "icon": "person",
-        "label": "I help teams stay productive by solving the everyday technology"
-      },
-      {
-        "icon": "person",
-        "label": "problems that get in the way—from device and network issues to user"
-      },
-      {
-        "icon": "person",
-        "label": "support and office systems."
-      },
-      {
-        "icon": "settings",
-        "label": "What I do"
-      },
-      {
-        "icon": "support",
-        "label": "- IT and help-desk support across Windows, macOS, Linux, Android,"
-      },
-      {
-        "icon": "support",
-        "label": "and iOS"
-      },
-      {
-        "icon": "settings",
-        "label": "- Hardware, software, network, and user-account troubleshooting"
-      },
-      {
-        "icon": "mail",
-        "label": "- Customer support through chat and email, using tools like Zendesk,"
-      },
-      {
-        "icon": "mail",
-        "label": "Freshdesk, and Jira"
-      },
-      {
-        "icon": "work",
-        "label": "- Practical office operations, CRM support, and accurate records"
-      },
-      {
-        "icon": "support",
-        "label": "I currently provide hands-on IT support for a 10–15 person office,"
-      },
-      {
-        "icon": "support",
-        "label": "handling the full range of day-to-day technology needs. My approach"
-      },
-      {
-        "icon": "support",
-        "label": "is straightforward: understand the issue, communicate clearly,"
-      },
-      {
-        "icon": "support",
-        "label": "resolve it, and keep people moving."
-      },
-      {
-        "icon": "work",
-        "label": "Experience beyond IT"
-      },
-      {
-        "icon": "work",
-        "label": "Before focusing on IT, I ran a mobile phone shop and worked in"
-      },
-      {
-        "icon": "work",
-        "label": "accounting. Those roles taught me to listen to customers, manage"
-      },
-      {
-        "icon": "work",
-        "label": "details carefully, and take responsibility from start to finish. I"
-      },
-      {
-        "icon": "work",
-        "label": "also take on freelance website, writing, and graphic-design work."
-      },
-      {
-        "icon": "person",
-        "label": "A little more"
-      },
-      {
-        "icon": "location_on",
-        "label": "- Based in Karachi, Pakistan; open to full-time or part-time remote"
-      },
-      {
-        "icon": "location_on",
-        "label": "work"
-      },
-      {
-        "icon": "language",
-        "label": "- Urdu: native · English: working proficiency"
-      },
-      {
-        "icon": "mail",
-        "label": "Have a remote support role or a project in mind? Let's talk."
-      }
+      { "icon": "support", "label": "Freelance IT and customer support, focused on clear, practical fixes." },
+      { "icon": "work", "label": "Hands-on IT support for a 10–15 person office." },
+      { "icon": "settings", "label": "Experienced with devices, networks, user accounts, Zendesk, Freshdesk, and Jira." },
+      { "icon": "work", "label": "Previously ran a mobile phone shop and worked in accounting." },
+      { "icon": "palette", "label": "Freelance website, writing, and graphic-design work." },
+      { "icon": "location_on", "label": "Karachi, Pakistan · Open to full-time or part-time remote work." },
+      { "icon": "language", "label": "Urdu: native · English: working proficiency." }
     ]
   },
   "stack": {
-    "title": "Tech stack",
+    "title": "Tech stack & skills",
     "groups": [
       {
-        "title": "Operating systems",
+        "title": "Languages",
         "items": [
-          {
-            "icon": "desktop_windows",
-            "label": "Windows"
-          },
-          {
-            "icon": "desktop_windows",
-            "label": "macOS"
-          },
-          {
-            "icon": "terminal",
-            "label": "Linux"
-          },
-          {
-            "icon": "android",
-            "label": "Android"
-          },
-          {
-            "icon": "desktop_windows",
-            "label": "iOS"
-          }
+          { "icon": "brand:swift", "label": "Swift" },
+          { "icon": "brand:javascript", "label": "JavaScript" },
+          { "icon": "brand:html5", "label": "HTML" },
+          { "icon": "brand:css", "label": "CSS" }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          { "icon": "support", "label": "Zendesk" },
+          { "icon": "mail", "label": "Freshdesk" },
+          { "icon": "web", "label": "Jira" },
+          { "icon": "work", "label": "CRM" },
+          { "icon": "mail", "label": "Chat & email" },
+          { "icon": "book_2", "label": "Record keeping" }
+        ]
+      },
+      {
+        "title": "Platforms",
+        "items": [
+          { "icon": "desktop_windows", "label": "Windows" },
+          { "icon": "desktop_windows", "label": "macOS" },
+          { "icon": "terminal", "label": "Linux" },
+          { "icon": "android", "label": "Android" },
+          { "icon": "desktop_windows", "label": "iOS" }
         ]
       },
       {
         "title": "IT support",
         "items": [
-          {
-            "icon": "support",
-            "label": "Help-desk support"
-          },
-          {
-            "icon": "settings",
-            "label": "Hardware"
-          },
-          {
-            "icon": "code",
-            "label": "Software"
-          },
-          {
-            "icon": "cloud",
-            "label": "Networking"
-          },
-          {
-            "icon": "key",
-            "label": "User accounts"
-          }
+          { "icon": "support", "label": "Help-desk support" },
+          { "icon": "settings", "label": "Hardware & software" },
+          { "icon": "cloud", "label": "Networking" },
+          { "icon": "key", "label": "User accounts" }
         ]
       },
       {
-        "title": "Customer support",
+        "title": "Creative work",
         "items": [
-          {
-            "icon": "mail",
-            "label": "Zendesk"
-          },
-          {
-            "icon": "mail",
-            "label": "Freshdesk"
-          },
-          {
-            "icon": "mail",
-            "label": "Jira"
-          },
-          {
-            "icon": "mail",
-            "label": "Chat & email"
-          }
+          { "icon": "web", "label": "Websites" },
+          { "icon": "edit", "label": "Writing" },
+          { "icon": "palette", "label": "Graphic design" },
+          { "icon": "work", "label": "Office operations" }
         ]
       },
       {
-        "title": "Office and creative",
+        "title": "Spoken languages",
         "items": [
-          {
-            "icon": "work",
-            "label": "Office operations"
-          },
-          {
-            "icon": "work",
-            "label": "CRM"
-          },
-          {
-            "icon": "book_2",
-            "label": "Record keeping"
-          },
-          {
-            "icon": "web",
-            "label": "Websites"
-          },
-          {
-            "icon": "edit",
-            "label": "Writing"
-          },
-          {
-            "icon": "palette",
-            "label": "Graphic design"
-          }
+          { "icon": "language", "label": "Urdu · Native" },
+          { "icon": "language", "label": "English · Working proficiency" }
         ]
       }
     ]
   },
   "projects": {
     "source": "manual",
-    "repos": [
-      "WrtPulse"
-    ],
+    "repos": ["WrtPulse"],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
@@ -277,24 +134,9 @@
   },
   "buttons": {
     "items": [
-      {
-        "icon": "web",
-        "label": "Visit my portfolio",
-        "url": "https://rayxvyy.github.io",
-        "style": "tonal"
-      },
-      {
-        "icon": "book_2",
-        "label": "All repositories",
-        "url": "",
-        "style": "tonal"
-      },
-      {
-        "icon": "mail",
-        "label": "Email me",
-        "url": "mailto:abdulrafay437@gmail.com",
-        "style": "tonal"
-      }
+      { "icon": "web", "label": "Visit my portfolio", "url": "https://rayxvyy.github.io", "style": "tonal" },
+      { "icon": "book_2", "label": "All repositories", "url": "", "style": "tonal" },
+      { "icon": "mail", "label": "Email me", "url": "mailto:abdulrafay437@gmail.com", "style": "tonal" }
     ],
     "card": true
   }
