@@ -1,34 +1,21 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
-    <img src="assets/profile-light.svg" width="100%" alt="Hi, I'm Rafay. I help teams stay productive by solving the everyday technology problems that get in the way—from device and network issues to user support and office systems.">
-  </picture>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://rayxvyy.github.io">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-button-dark.svg">
-      <img src="assets/portfolio-button-light.svg" width="230" alt="Visit my portfolio">
-    </picture>
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:abdulrafay437@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/email-button-dark.svg">
-      <img src="assets/email-button-light.svg" width="230" alt="Email me">
-    </picture>
-  </a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Rafay."></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/content-dark.svg">
-  <img src="assets/content-light.svg" width="100%" alt="What I do: IT and help-desk support across Windows, macOS, Linux, Android, and iOS; hardware, software, network, and user-account troubleshooting; customer support through chat and email using Zendesk, Freshdesk, and Jira; practical office operations, CRM support, and accurate records. I currently provide hands-on IT support for a 10–15 person office. Experience beyond IT: mobile phone shop owner and accounting work, plus freelance website, writing, and graphic-design work. Based in Karachi, Pakistan; open to full-time or part-time remote work. Urdu: native; English: working proficiency.">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-l-dark.svg"><img src="assets/button-l-light.svg" width="12.970%" alt=""></picture><a href="https://rayxvyy.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="27.958%" alt="Visit my portfolio"></picture></a><a href="https://github.com/rayxvyy?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="25.939%" alt="All repositories"></picture></a><a href="mailto:abdulrafay437@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="20.161%" alt="Email me"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-r-dark.svg"><img src="assets/button-r-light.svg" width="12.970%" alt=""></picture>
 
-<a href="mailto:abdulrafay437@gmail.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
-    <img src="assets/contact-light.svg" width="100%" alt="Have a remote support role or a project in mind? Let's talk.">
-  </picture>
-</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+
+<a href="https://github.com/rayxvyy/WrtPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-wrtpulse-dark.svg"><img src="assets/project-wrtpulse-light.svg" width="49%" alt="WrtPulse"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+
+<a href="https://metawka.github.io/expressive-profile/?from=rayxvyy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
+</div>
