@@ -17,94 +17,170 @@
     "stats",
     "streak"
   ],
-  "hidden": ["socials"],
+  "hidden": [
+    "socials"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "Rafay.",
-    "subtitle": "Freelance & Tech Enthusiast",
+    "name": "Rafay",
+    "subtitle": "A Freelancer & Tech Enthusiast",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "soft",
     "chips": [
-      { "icon": "public", "label": "Earth" },
-      { "icon": "person", "label": "Hobbyist" },
-      { "icon": "book_2", "label": "Self-taught" }
+      {
+        "icon": "location_on",
+        "label": "Earth"
+      },
+      {
+        "icon": "code",
+        "label": "Hobbyist"
+      },
+      {
+        "icon": "school",
+        "label": "Self Taught"
+      },
+      {
+        "icon": "folder_check_2",
+        "label": "MIT Only"
+      }
     ]
   },
   "about": {
     "title": "About me",
     "items": [
-      { "icon": "support", "label": "Freelance IT and customer support, focused on clear, practical fixes." },
-      { "icon": "work", "label": "Hands-on IT support for a 10–15 person office." },
-      { "icon": "settings", "label": "Experienced with devices, networks, user accounts, Zendesk, Freshdesk, and Jira." },
-      { "icon": "work", "label": "Previously ran a mobile phone shop and worked in accounting." },
-      { "icon": "palette", "label": "Freelance website, writing, and graphic-design work." },
-      { "icon": "location_on", "label": "Karachi, Pakistan · Open to full-time or part-time remote work." },
-      { "icon": "language", "label": "Urdu: native · English: working proficiency." }
+      {
+        "icon": "person",
+        "label": "From Pakistan, IT Manager by day"
+      },
+      {
+        "icon": "reset_wrench",
+        "label": "The \"have you tried restarting it?\" guy at work"
+      },
+      {
+        "icon": "computer",
+        "label": "I like breaking and fixing things, sometimes on purpose :p"
+      },
+      {
+        "icon": "shield",
+        "label": "Exploring cybersecurity and tinkering with PC builds"
+      },
+      {
+        "icon": "gamepad_right",
+        "label": "\tPS5 player: Call of Duty and Forza"
+      },
+      {
+        "icon": "pets",
+        "label": "My cats and fish tank are my favorite coworkers :D"
+      }
     ]
   },
   "stack": {
-    "title": "Tech stack & skills",
+    "title": "Tech stack",
     "groups": [
       {
         "title": "Languages",
         "items": [
-          { "icon": "brand:swift", "label": "Swift" },
-          { "icon": "brand:javascript", "label": "JavaScript" },
-          { "icon": "brand:html5", "label": "HTML" },
-          { "icon": "brand:css", "label": "CSS" }
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:swift",
+            "label": "Swift"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          }
         ]
       },
       {
         "title": "Tools",
         "items": [
-          { "icon": "support", "label": "Zendesk" },
-          { "icon": "mail", "label": "Freshdesk" },
-          { "icon": "web", "label": "Jira" },
-          { "icon": "work", "label": "CRM" },
-          { "icon": "mail", "label": "Chat & email" },
-          { "icon": "book_2", "label": "Record keeping" }
+          {
+            "icon": "brand:github",
+            "label": "Github"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:zedindustries",
+            "label": "Zed"
+          },
+          {
+            "icon": "brand:ruff",
+            "label": "Ruff"
+          },
+          {
+            "icon": "brand:jirasoftware",
+            "label": "Jira"
+          },
+          {
+            "icon": "brand:civicrm",
+            "label": "CRM"
+          },
+          {
+            "icon": "brand:zendesk",
+            "label": "ZenDesk"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          }
         ]
       },
       {
         "title": "Platforms",
         "items": [
-          { "icon": "desktop_windows", "label": "Windows" },
-          { "icon": "desktop_windows", "label": "macOS" },
-          { "icon": "terminal", "label": "Linux" },
-          { "icon": "android", "label": "Android" },
-          { "icon": "desktop_windows", "label": "iOS" }
-        ]
-      },
-      {
-        "title": "IT support",
-        "items": [
-          { "icon": "support", "label": "Help-desk support" },
-          { "icon": "settings", "label": "Hardware & software" },
-          { "icon": "cloud", "label": "Networking" },
-          { "icon": "key", "label": "User accounts" }
-        ]
-      },
-      {
-        "title": "Creative work",
-        "items": [
-          { "icon": "web", "label": "Websites" },
-          { "icon": "edit", "label": "Writing" },
-          { "icon": "palette", "label": "Graphic design" },
-          { "icon": "work", "label": "Office operations" }
-        ]
-      },
-      {
-        "title": "Spoken languages",
-        "items": [
-          { "icon": "language", "label": "Urdu · Native" },
-          { "icon": "language", "label": "English · Working proficiency" }
+          {
+            "icon": "brand:mikrotik",
+            "label": "MikroTik"
+          },
+          {
+            "icon": "brand:gnubash",
+            "label": "Bash"
+          },
+          {
+            "icon": "brand:elementor",
+            "label": "Elementor"
+          },
+          {
+            "icon": "brand:github",
+            "label": "Azure"
+          },
+          {
+            "icon": "brand:kalilinux",
+            "label": "Linux"
+          }
         ]
       }
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": ["WrtPulse"],
+    "source": "pinned",
+    "repos": [],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
@@ -127,16 +203,44 @@
     "days": "days"
   },
   "socials": {
-    "items": [],
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
+      }
+    ],
     "variant": "chip",
     "fill": "tonal",
     "card": true
   },
   "buttons": {
     "items": [
-      { "icon": "web", "label": "Visit my portfolio", "url": "https://rayxvyy.github.io", "style": "tonal" },
-      { "icon": "book_2", "label": "All repositories", "url": "", "style": "tonal" },
-      { "icon": "mail", "label": "Email me", "url": "mailto:abdulrafay437@gmail.com", "style": "tonal" }
+      {
+        "icon": "language",
+        "label": "Portfolio",
+        "url": "https://rayxvyy.github.io/",
+        "style": "tonal"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/rayxvyy?tab=repositories",
+        "style": "tonal"
+      },
+      {
+        "icon": "mail",
+        "label": "Email Me",
+        "url": "rayxvy@icould.com",
+        "style": "tonal"
+      }
     ],
     "card": true
   }
