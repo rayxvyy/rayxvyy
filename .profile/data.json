@@ -1,8 +1,8 @@
 {
- "key": "b0dfec1e",
+ "key": "73bed965",
  "stars": 0,
- "contributions": 21,
- "repos": 19,
+ "contributions": 34,
+ "repos": 21,
  "followers": 0,
  "languages": [
   [
@@ -10,16 +10,16 @@
    192407
   ],
   [
+   "JavaScript",
+   66684
+  ],
+  [
    "CSS",
-   11887
+   46341
   ],
   [
    "HTML",
-   9277
-  ],
-  [
-   "JavaScript",
-   179
+   35926
   ]
  ],
  "days": [
@@ -119,11 +119,15 @@
     "today": false
    },
    {
-    "c": 14,
+    "c": 27,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
@@ -133,6 +137,24 @@
  },
  "pins": [],
  "all": [
+  {
+   "name": "register",
+   "url": "https://github.com/rayxvyy/register",
+   "text": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "portfolio",
+   "url": "https://github.com/rayxvyy/portfolio",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
   {
    "name": "WrtPulse",
    "url": "https://github.com/rayxvyy/WrtPulse",
